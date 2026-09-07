@@ -61,7 +61,7 @@
     <header class="legal-hero wrap">
       <div class="eyebrow">Legal</div>
       <h1 class="sec-title" style="margin-bottom:0;">Privacy Policy</h1>
-      <p class="legal-updated">Last updated: August 13, 2026</p>
+      <p class="legal-updated">Last updated: September 7, 2026</p>
     </header>
 
     <section class="wrap" style="border-top:none; padding-top:0;">
@@ -75,7 +75,7 @@
           <div class="legal-num">01</div>
           <div>
             <h2>What Limits reads</h2>
-            <p>Limits reads usage percentages and reset times from your Claude and/or ChatGPT account, using the same logged-in session your browser would use. It has no access to your conversation content — only to usage figures.</p>
+            <p>Limits reads usage percentages and reset times from your Claude and/or ChatGPT account, using the same logged-in session your browser would use. Its usage requests read usage figures and account information needed to retrieve them; they do not request conversation content. Signing in creates an authenticated session with the provider, rather than a separate read-only account permission.</p>
           </div>
         </article>
 
@@ -83,7 +83,7 @@
           <div class="legal-num">02</div>
           <div>
             <h2>What Limits sends</h2>
-            <p>Nothing, anywhere, outside of claude.ai and chatgpt.com themselves — no analytics, no tracking, no server of our own. Limits has no backend infrastructure at all.</p>
+            <p>Limits requests usage data from Claude and ChatGPT. Signing in also loads the provider’s authentication pages and the services those pages use. Limits has no backend of its own and adds no analytics or advertising SDKs.</p>
             <p>Threshold notifications are purely local (macOS <code>UserNotifications</code>) — not push notifications, and no data travels through them.</p>
           </div>
         </article>
@@ -92,7 +92,7 @@
           <div class="legal-num">03</div>
           <div>
             <h2>Where it's stored</h2>
-            <p>Limits runs inside the macOS App Sandbox. It doesn't keep its own copy of your login session — that's left to the system's WebKit storage, exactly as Safari would handle it. Claude and ChatGPT each get their own separate, isolated storage; neither provider can see the other's cookies.</p>
+            <p>Limits runs inside the macOS App Sandbox. WebKit manages its sign-in sessions in separate website data stores for Claude and ChatGPT. These are stores used by Limits, not your Safari browsing session.</p>
             <p>If you turn off "remember sign-ins" in the app, your login is kept in memory only and disappears when Limits closes. The app itself stores only display settings — refresh interval, the provider chosen for the menu bar, and appearance — never usage data, tokens, or account identifiers.</p>
           </div>
         </article>
@@ -101,7 +101,7 @@
           <div class="legal-num">04</div>
           <div>
             <h2>Deleting your data</h2>
-            <p>Drag Limits to the Trash in Finder. macOS automatically deletes all of the app's data — settings and stored login alike — because that's how it handles sandboxed apps.</p>
+            <p>Before uninstalling, use Disconnect for both Claude and ChatGPT in Limits. This clears the corresponding provider website data from the app’s active WebKit stores. You can then quit and remove the app. Moving the app to the Trash does not guarantee removal of all preferences or stored website data. For help with remaining local data, contact support@nocode23.com.</p>
           </div>
         </article>
 
